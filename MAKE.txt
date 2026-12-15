@@ -1,0 +1,12 @@
+CXX = g++
+CXXFLAGS = -02 -Wall -std=c++98
+TARGER = arith
+SRC = arith.cpp
+
+all: $(TARGET)
+
+$(TARGET): $(SRC)
+	$(CCX) $CXXFLAGS -o $(TARGET) $(SRC)
+clean:
+	rm -f $(TARGET) $(TARGET).exe
+.PHONY: all clean
